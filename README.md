@@ -1,10 +1,11 @@
 
-
-Uploading bandicam 2026-12-04 00-01-49-488.mp4…
-
 # QuantumEdgeAI — Automated MetaTrader 5 Trading System
 
 **QuantumEdgeAI** is an advanced algorithmic trading suite for **MetaTrader 5 (MT5)** combining multi-timeframe market structure analysis, Smart Money Concepts (SMC), Price Action, and automated risk management inside a real-time desktop GUI.
+
+
+https://github.com/user-attachments/assets/f5f4dd31-378e-45b5-9da4-02eb4bd816a2
+
 
 ---
 
