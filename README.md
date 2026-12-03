@@ -28,5 +28,5 @@
 
 ### 1. Clone or Download the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/QuantumEdgeAI.git](https://github.com/YOUR_USERNAME/QuantumEdgeAI.git)
+git clone [https://github.com/meh01/TradingBotAi.git]([https://github.com/YOUR_USERNAME/QuantumEdgeAI.git](https://github.com/meh01/TradingBotAi.git))
 cd QuantumEdgeAI
